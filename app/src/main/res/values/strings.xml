@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskBloom</string>
+    <string name="app_title">TaskBloom App</string>
+    <string name="subtitle">Track your day with a real Android app (offline, local storage).</string>
+    <string name="add_task">Add task</string>
+    <string name="delete_task">Delete task</string>
+    <string name="new_task_title">New task</string>
+    <string name="new_task_hint">What do you need to do?</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+</resources>
